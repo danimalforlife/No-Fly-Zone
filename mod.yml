@@ -1,0 +1,14 @@
+title: No Fly Zone
+originalAuthor: danimalforlife
+description: |+
+  Fixes the AI of enemies and things that can fly.
+
+dependencies: 
+assets:
+
+#Object Entry
+- name: 00objentry.bin
+  package: kh2_first
+  method: copy
+  source:
+  - name: 00objentry.bin
